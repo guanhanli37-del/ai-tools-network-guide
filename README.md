@@ -74,8 +74,8 @@ curl https://ipinfo.io
 
 使用中遇到任何连不上、用不了的问题，我们都会尽力帮你调整到能用：可以在官网控制台联系客服，或到 [Telegram 售后交流群](https://t.me/+3OqSu2mLBTJjMWE9) 找我们。
 
-- 官网：<https://m.mingfeng-mall.xyz/?utm_source=gh_own_aiguide>
-- 使用指南合集：<https://m.mingfeng-mall.xyz/guide/?utm_source=gh_own_aiguide>
+- 官网：<https://hank.hankli1214.xyz/?utm_source=gh_own_aiguide>
+- 使用指南合集：<https://hank.hankli1214.xyz/guide/?utm_source=gh_own_aiguide>
 
 ## 许可
 
