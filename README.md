@@ -20,12 +20,12 @@
 |---|------|------------|
 | 01 | [地区不支持 / 地区不可用排查](docs/01-region-not-available.md) | ChatGPT、Gemini 提示「所在国家或地区不支持」，换了节点也没用 |
 | 02 | [终端 / 命令行 AI 工具走代理](docs/02-terminal-cli-proxy.md) | 浏览器能用，终端里的 Codex CLI、Gemini CLI、git、npm 超时 |
-| 03 | [Claude Code 常见报错排查](docs/03-claude-code-errors.md) | ECONNRESET、403、登录回调失败、证书错误 |
+| 03 | [Claude Code 常见报错排查](docs/03-claude-code-errors.md) | ECONNRESET、403、登录回调失败、证书错误（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
 | 04 | [Cursor / VS Code / Copilot 代理设置](docs/04-cursor-vscode-proxy.md) | 编辑器 AI 没响应、回复到一半中断、HTTP/2 兼容问题 |
 | 05 | [429、额度、服务繁忙：限流还是网络？](docs/05-429-rate-limit.md) | 看懂报错，避免「一报错就换节点」 |
 | 06 | [DNS / IPv6 / WebRTC 导致出口不一致](docs/06-dns-ipv6-leak.md) | 同一节点时好时坏、地区判断来回变 |
 | 07 | [AI 服务域名清单与分流规则](docs/07-ai-domain-rules.md) | 规则模式下部分域名漏走直连；给 AI 固定一个出口 |
-| 08 | [MCP 服务器连不上](docs/08-mcp-server.md) | Cursor / Windsurf / Claude Code 的 MCP 启动超时 |
+| 08 | [MCP 服务器连不上](docs/08-mcp-server.md) | Cursor / Windsurf / Claude Code（Claude 账号需自备，限 Anthropic 支持的国家/地区使用）的 MCP 启动超时 |
 
 ---
 
