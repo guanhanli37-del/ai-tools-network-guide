@@ -65,6 +65,6 @@ ChatGPT 除了主域名，还会访问登录、静态资源、统计等多个域
 
 ---
 
-延伸阅读：[ChatGPT 提示地区不支持（原文）](https://m.mingfeng-mall.xyz/guide/chatgpt-diqu-bu-zhichi.html?utm_source=gh_own_aiguide) · [Gemini 提示地区不可用](https://m.mingfeng-mall.xyz/guide/gemini-diqu-tishi.html?utm_source=gh_own_aiguide)
+延伸阅读：[ChatGPT 提示地区不支持（原文）](https://hank.hankli1214.xyz/guide/chatgpt-diqu-bu-zhichi.html?utm_source=gh_own_aiguide) · [Gemini 提示地区不可用](https://hank.hankli1214.xyz/guide/gemini-diqu-tishi.html?utm_source=gh_own_aiguide)
 
 [← 返回目录](../README.md)
