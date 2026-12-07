@@ -8,7 +8,7 @@
 **适用范围说明**：各 AI 服务的可用地区、账号与订阅要求由服务商决定。本仓库只讨论「人在服务支持的地区、账号本身正常，但网络连接不稳定」这类问题，不提供任何改变服务商地区限制的方法。请遵守各服务的使用条款。
 
 > 客户端（Clash Verge Rev / FlClash / sing-box / v2rayN / 小火箭）的订阅导入、TUN、分流与故障排查，已整理到姊妹仓库 **[clash-singbox-config-tips](https://github.com/guanhanli37-del/clash-singbox-config-tips)**。
-> 想要一台固定 IP、浏览器打开即用的远程开发环境，见 **[cloud-dev-environment-guide](https://github.com/guanhanli37-del/cloud-dev-environment-guide)**。
+> 想要一台浏览器打开即用、预装 AI 编程工具的 Windows 远程电脑，见 **[cloud-dev-environment-guide](https://github.com/guanhanli37-del/cloud-dev-environment-guide)**。
 
 **最后更新：2026-12-07**
 
